@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | GDGC MSIT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="register-section">
+        <div class="register-container" style="max-width: 1000px;">
+
+            <h1>GDGC MSIT Admin Dashboard</h1>
+            <p>Registered Member Information</p>
+
+            <button id="logout-button">Logout</button>
+
+            <p id="admin-message"></p>
+
+            <div style="overflow-x: auto;">
+                <table id="members-table" border="1"
+                    cellpadding="10" cellspacing="0"
+                    style="width: 100%; margin-top: 25px; border-collapse: collapse;">
+
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>College</th>
+                            <th>Department</th>
+                            <th>Year</th>
+                            <th>Domain</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="members-list"></tbody>
+
+                </table>
+            </div>
+
+            <a href="index.html">Back to Home</a>
+
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="admin.js"></script>
+
+</body>
+</html>

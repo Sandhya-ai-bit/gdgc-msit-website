@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Member Dashboard | GDGC MSIT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h2 class="logo">GDGC MSIT</h2>
+
+        <button id="logout-button">Logout</button>
+    </header>
+
+    <main class="member-dashboard">
+
+        <section class="member-welcome">
+            <h1>Welcome, <span id="member-name">Member</span>!</h1>
+            <p>Welcome to your GDGC MSIT member dashboard.</p>
+        </section>
+
+        <section class="member-details">
+            <h2>Your Profile</h2>
+
+            <p><strong>Name:</strong> <span id="profile-name"></span></p>
+            <p><strong>Email:</strong> <span id="profile-email"></span></p>
+            <p><strong>College:</strong> <span id="profile-college"></span></p>
+            <p><strong>Department:</strong> <span id="profile-department"></span></p>
+            <p><strong>Year:</strong> <span id="profile-year"></span></p>
+            <p><strong>Domain:</strong> <span id="profile-domain"></span></p>
+        </section>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="member.js"></script>
+
+</body>
+</html>

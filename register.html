@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Member Registration | GDGC MSIT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="register-section">
+        <div class="register-container">
+
+            <h1>Join GDGC MSIT</h1>
+            <p>Create your member account</p>
+
+            <form id="register-form">
+
+                <label for="full-name">Full Name</label>
+                <input type="text" id="full-name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" required>
+
+                <label for="college">College</label>
+                <input type="text" id="college" required>
+
+                <label for="department">Department</label>
+                <input type="text" id="department" required>
+
+                <label for="study-year">Year of Study</label>
+                <select id="study-year" required>
+                    <option value="">Select your year</option>
+                    <option value="1st Year">1st Year</option>
+                    <option value="2nd Year">2nd Year</option>
+                    <option value="3rd Year">3rd Year</option>
+                    <option value="4th Year">4th Year</option>
+                </select>
+
+                <label for="domain">Choose Your Domain</label>
+                <select id="domain" required>
+                    <option value="">Select a domain</option>
+                    <option value="Web and App Development">Web and App Development</option>
+                    <option value="Cloud">Cloud</option>
+                    <option value="Management">Management</option>
+                    <option value="Competitive Programming">Competitive Programming</option>
+                    <option value="Creative Media and PR">Creative Media and PR</option>
+                    <option value="UI/UX">UI/UX</option>
+                    <option value="AI/ML">AI/ML</option>
+                </select>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" minlength="8" required>
+
+                <button type="submit">Register</button>
+
+                <p id="register-message"></p>
+
+            </form>
+
+            <p>Already a member? <a href="login.html">Login</a></p>
+            <a href="index.html">Back to Home</a>
+
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="register.js"></script>
+
+</body>
+</html>
