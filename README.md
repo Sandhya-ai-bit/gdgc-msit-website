@@ -19,6 +19,7 @@ The website introduces students to the GDGC MSIT community, its domains, activit
 - Separate admin login and protected dashboard.
 - Admin access to registered member details.
 - Supabase authentication and database integration.
+- Interactive event carousel featuring workshops, technical sessions, and hackathons.
 
 ## System Architecture
 
@@ -73,12 +74,14 @@ gdgc-msit-website/
 ├── index.html
 ├── style.css
 ├── script.js
+│
 ├── register.html
 ├── register.js
 ├── login.html
 ├── login.js
 ├── member.html
 ├── member.js
+│
 ├── admin-login.html
 ├── admin-login.js
 ├── admin.html
@@ -86,7 +89,12 @@ gdgc-msit-website/
 │
 ├── images/
 │   ├── gdgc-logo.png
-│   └── architecture-diagram.webp
+│   ├── architecture-diagram.webp
+│   │
+│   └── events/
+│       ├── workshops.jpg
+│       ├── technical-session.jpg
+│       └── hackathon.jpg
 │
 ├── .gitignore
 └── README.md
