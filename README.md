@@ -22,7 +22,9 @@ The website introduces students to the GDGC MSIT community, its domains, activit
 
 ## System Architecture
 
-![GDGC MSIT System Architecture](images/system-architecture-diagram.png)
+<p align="center">
+  <img src="images/system-architecture-diagram.png" alt="GDGC MSIT System Architecture" width="700">
+</p>
 
 The system has four main parts:
 
