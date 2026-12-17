@@ -2893,3 +2893,10 @@ body.dark-mode .team .team-card {
         box-sizing: border-box;
     }
 }
+section.faq {
+    background: #FDF9F3 !important;
+}
+
+body.dark-mode section.faq {
+    background: #202b3d !important;
+}
