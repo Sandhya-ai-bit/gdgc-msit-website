@@ -21,6 +21,7 @@
                 <li><a href="#domains">Domains</a></li>
                 <li><a href="#events">Events</a></li>
                 <li><a href="#team">Team</a></li>
+                <li><a href="#faq">FAQ</a></li>
             </ul>
             <div class="nav-actions">
                 <button id="theme-toggle">Dark Mode</button>
@@ -31,28 +32,66 @@
    
 <main>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="hero-content">
-            <p class="hero-tag">GOOGLE DEVELOPER GROUPS ON CAMPUS</p>
+  
+<!-- Hero Section -->
+<section class="hero" id="home">
 
-            <h1>
-                Learn. Build.
-                <span>Grow Together</span>
-            </h1>
+    <div class="hero-content">
+        <p class="hero-tag">GOOGLE DEVELOPER GROUPS ON CAMPUS</p>
 
-            <p class="hero-description">
-                A community of curious minds at MSIT,
-                coming together to explore technology,
-                build projects and learn from each other.
-            </p>
+        <h1 class="hero-title">
+            <span class="hero-word">Learn.</span>
+            <span class="hero-word">Build.</span>
+            <span class="hero-word hero-highlight">Grow Together.</span>
+        </h1>
 
-            <div class="hero-buttons">
-                <a href="register.html" class="primary-btn">Become a Member</a>
-                <a href="#about" class="secondary-btn">Explore Community</a>
+        <p class="hero-description">
+            A community of curious minds at MSIT,
+            coming together to explore technology,
+            build projects and learn from each other.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="register.html" class="primary-btn">Become a Member</a>
+            <a href="#about" class="secondary-btn">Explore Community</a>
+        </div>
+    </div>
+
+    <!-- Hero Visual -->
+    <div class="hero-visual">
+
+        <div class="floating-badge badge-one">&lt;/&gt; Web Development</div>
+        <div class="floating-badge badge-two">✦ AI & Innovation</div>
+
+        <div class="code-window">
+            <div class="window-top">
+                <span></span>
+                <span></span>
+                <span></span>
+                <p>community.js</p>
+            </div>
+
+            <div class="code-content">
+                <p><span>01</span> <b>const</b> community = {</p>
+                <p><span>02</span> &nbsp; learn: <em>true</em>,</p>
+                <p><span>03</span> &nbsp; build: <em>true</em>,</p>
+                <p><span>04</span> &nbsp; grow: <em>"together"</em></p>
+                <p><span>05</span> };</p>
+                <br>
+                <p><span>06</span> community.connect();</p>
+            </div>
+
+            <div class="code-footer">
+                <span>●</span> Ready to create something?
             </div>
         </div>
-    </section>
+
+        <div class="floating-badge badge-three">☁ Cloud</div>
+
+    </div>
+
+</section>
+
 
     <!-- About Section -->
     <section class="about" id="about">
@@ -81,46 +120,212 @@
                 and build something meaningful together.
             </p>
         </div>
+        
     </section>
 
-    <!-- Domains Section -->
-    <section class="domains" id="domains">
+<!-- Domains Section -->
+<section class="domains" id="domains">
+    <div class="domains-heading">
         <p class="section-tag">WHAT WE EXPLORE</p>
         <h2>Explore Our Domains</h2>
+        <p>Find your interests. Discover your potential. Build something meaningful.</p>
+    </div>
 
-        <div class="domain-container">
-            <div class="domain-card"><h3>Web and App Development</h3></div>
-            <div class="domain-card"><h3>Cloud</h3></div>
-            <div class="domain-card"><h3>Management</h3></div>
-            <div class="domain-card"><h3>Competitive Programming</h3></div>
-            <div class="domain-card"><h3>Creative Media and PR</h3></div>
-            <div class="domain-card"><h3>UI/UX</h3></div>
-            <div class="domain-card"><h3>AI/ML</h3></div>
+    <div class="domain-carousel">
+        <button class="domain-carousel-btn" id="domain-prev"
+            aria-label="Previous domain">&#8592;</button>
+
+        <div class="domain-carousel-stage">
+
+            <article class="domain-slide active">
+                <div class="domain-visual domain-web">
+                    <span class="domain-number">01 / 07</span>
+                    <span class="domain-symbol">&lt;/&gt;</span>
+                    <span class="domain-category">CREATE</span>
+                </div>
+                <div class="domain-info">
+                    <p>DESIGN & DEVELOPMENT</p>
+                    <h3>Web and App Development</h3>
+                    <p>Turn ideas into interactive websites and useful applications.</p>
+                </div>
+            </article>
+
+            <article class="domain-slide">
+                <div class="domain-visual domain-cloud">
+                    <span class="domain-number">02 / 07</span>
+                    <span class="domain-symbol">&#9729;</span>
+                    <span class="domain-category">CONNECT</span>
+                </div>
+                <div class="domain-info">
+                    <p>BUILD & DEPLOY</p>
+                    <h3>Cloud</h3>
+                    <p>Explore cloud platforms, infrastructure and scalable solutions.</p>
+                </div>
+            </article>
+
+            <article class="domain-slide">
+                <div class="domain-visual domain-management">
+                    <span class="domain-number">03 / 07</span>
+                    <span class="domain-symbol">&#9734;</span>
+                    <span class="domain-category">LEAD</span>
+                </div>
+                <div class="domain-info">
+                    <p>PLAN & ORGANISE</p>
+                    <h3>Management</h3>
+                    <p>Bring people together, coordinate ideas and make things happen.</p>
+                </div>
+            </article>
+
+            <article class="domain-slide">
+                <div class="domain-visual domain-cp">
+                    <span class="domain-number">04 / 07</span>
+                    <span class="domain-symbol">{ }</span>
+                    <span class="domain-category">SOLVE</span>
+                </div>
+                <div class="domain-info">
+                    <p>THINK & COMPETE</p>
+                    <h3>Competitive Programming</h3>
+                    <p>Strengthen problem-solving skills through algorithms and coding challenges.</p>
+                </div>
+            </article>
+
+            <article class="domain-slide">
+                <div class="domain-visual domain-creative">
+                    <span class="domain-number">05 / 07</span>
+                    <span class="domain-symbol">&#10024;</span>
+                    <span class="domain-category">CREATE STORIES</span>
+                </div>
+                <div class="domain-info">
+                    <p>DESIGN & COMMUNICATE</p>
+                    <h3>Creative Media and PR</h3>
+                    <p>Express ideas through creative content, media and communication.</p>
+                </div>
+            </article>
+
+            <article class="domain-slide">
+                <div class="domain-visual domain-uiux">
+                    <span class="domain-number">06 / 07</span>
+                    <span class="domain-symbol">&#9638;</span>
+                    <span class="domain-category">DESIGN</span>
+                </div>
+                <div class="domain-info">
+                    <p>DESIGN EXPERIENCES</p>
+                    <h3>UI/UX</h3>
+                    <p>Create thoughtful, intuitive and user-friendly digital experiences.</p>
+                </div>
+            </article>
+
+            <article class="domain-slide">
+                <div class="domain-visual domain-aiml">
+                    <span class="domain-number">07 / 07</span>
+                    <span class="domain-symbol">&#10038;</span>
+                    <span class="domain-category">INNOVATE</span>
+                </div>
+                <div class="domain-info">
+                    <p>EXPLORE INTELLIGENCE</p>
+                    <h3>AI/ML</h3>
+                    <p>Explore artificial intelligence, machine learning and intelligent solutions.</p>
+                </div>
+            </article>
+
         </div>
-    </section>
 
-    <!-- Events Section -->
-    <section class="events" id="events">
+        <button class="domain-carousel-btn" id="domain-next"
+            aria-label="Next domain">&#8594;</button>
+    </div>
+
+    <div class="domain-carousel-footer">
+        <div class="domain-carousel-dots">
+            <button class="domain-dot active" data-domain="0" aria-label="Web and App Development"></button>
+            <button class="domain-dot" data-domain="1" aria-label="Cloud"></button>
+            <button class="domain-dot" data-domain="2" aria-label="Management"></button>
+            <button class="domain-dot" data-domain="3" aria-label="Competitive Programming"></button>
+            <button class="domain-dot" data-domain="4" aria-label="Creative Media and PR"></button>
+            <button class="domain-dot" data-domain="5" aria-label="UI UX"></button>
+            <button class="domain-dot" data-domain="6" aria-label="AI ML"></button>
+        </div>
+        <p>Explore all seven domains</p>
+    </div>
+</section>
+
+<!-- Events Section -->
+<section class="events" id="events">
+    <div class="events-heading">
         <p class="section-tag">OUR COMMUNITY</p>
         <h2>Events and Activities</h2>
+        <p>Discover opportunities to learn, create and connect.</p>
+    </div>
 
-        <div class="event-container">
-            <div class="event-card">
-                <h3>Workshops</h3>
-                <p>Hands-on learning sessions to explore new technologies.</p>
-            </div>
+    <div class="event-carousel">
+        <button class="carousel-btn prev-btn" id="event-prev"
+            aria-label="Previous event">
+            &#8592;
+        </button>
 
-            <div class="event-card">
-                <h3>Technical Sessions</h3>
-                <p>Learn concepts through technical discussions.</p>
-            </div>
+        <div class="event-carousel-stage" id="event-carousel">
 
-            <div class="event-card">
-                <h3>Hackathons</h3>
-                <p>Collaborate, solve problems and build projects.</p>
-            </div>
+            <article class="event-slide active" data-index="0">
+                <div class="event-visual workshop-visual">
+                    <span class="event-number">01 / 03</span>
+                    <span class="event-symbol">&#10022;</span>
+                    <span class="event-category">LEARN</span>
+                </div>
+                <div class="event-info">
+                    <p class="event-label">HANDS-ON LEARNING</p>
+                    <h3>Workshops</h3>
+                    <p>Explore new technologies through practical learning
+                        and interactive sessions.</p>
+                </div>
+            </article>
+
+            <article class="event-slide" data-index="1">
+                <div class="event-visual technical-visual">
+                    <span class="event-number">02 / 03</span>
+                    <span class="event-symbol">&lt;/&gt;</span>
+                    <span class="event-category">EXPLORE</span>
+                </div>
+                <div class="event-info">
+                    <p class="event-label">SHARE KNOWLEDGE</p>
+                    <h3>Technical Sessions</h3>
+                    <p>Discover concepts, exchange ideas and learn from
+                        technical discussions.</p>
+                </div>
+            </article>
+
+            <article class="event-slide" data-index="2">
+                <div class="event-visual hackathon-visual">
+                    <span class="event-number">03 / 03</span>
+                    <span class="event-symbol">&#9889;</span>
+                    <span class="event-category">BUILD</span>
+                </div>
+                <div class="event-info">
+                    <p class="event-label">CREATE TOGETHER</p>
+                    <h3>Hackathons</h3>
+                    <p>Collaborate with others, solve challenges and turn
+                        creative ideas into projects.</p>
+                </div>
+            </article>
+
         </div>
-    </section>
+
+        <button class="carousel-btn next-btn" id="event-next"
+            aria-label="Next event">
+            &#8594;
+        </button>
+    </div>
+
+    <div class="carousel-footer">
+        <div class="carousel-dots" id="event-dots">
+            <button class="carousel-dot active" data-slide="0"
+                aria-label="Show workshops"></button>
+            <button class="carousel-dot" data-slide="1"
+                aria-label="Show technical sessions"></button>
+            <button class="carousel-dot" data-slide="2"
+                aria-label="Show hackathons"></button>
+        </div>
+        <p class="carousel-hint">Use the arrows to explore</p>
+    </div>
+</section>
 
     <!-- Achievements Section -->
     <section class="achievements" id="achievements">
@@ -145,65 +350,152 @@
         </div>
     </section>
 
-    <!-- Team Section -->
-    <section class="team" id="team">
-        <p class="section-tag">THE PEOPLE BEHIND THE COMMUNITY</p>
-        <h2>Meet Our Team</h2>
+   
+<!-- Team Section -->
+<section class="team" id="team">
 
-        <div class="team-group">
-            <h3 class="team-role">Organizers</h3>
-            <div class="team-container">
-                <div class="team-card">
-                    <div class="team-image"></div>
-                    <h4>Organizer Name</h4>
-                    <p>Organizer</p>
-                </div>
-                <div class="team-card">
-                    <div class="team-image"></div>
-                    <h4>Organizer Name</h4>
-                    <p>Organizer</p>
-                </div>
-                <div class="team-card">
-                    <div class="team-image"></div>
-                    <h4>Organizer Name</h4>
-                    <p>Organizer</p>
-                </div>
+    <p class="section-tag">THE PEOPLE BEHIND THE COMMUNITY</p>
+    <h2>Meet Our Team</h2>
+
+    <!-- Organizers -->
+    <div class="team-group">
+        <h3 class="team-role">Organizers</h3>
+
+        <div class="team-container organizers-grid">
+            <div class="team-card">
+                <div class="team-image"></div>
+                <h4>Anushka Pain</h4>
+                <p>Organizer</p>
+            </div>
+
+            <div class="team-card">
+                <div class="team-image"></div>
+                <h4>Saikat Kumar Sardar</h4>
+                <p>Organizer</p>
+            </div>
+
+            <div class="team-card">
+                <div class="team-image"></div>
+                <h4>Raunak Das</h4>
+                <p>Organizer</p>
             </div>
         </div>
+    </div>
 
-        <div class="team-group">
-            <h3 class="team-role">Team Leads</h3>
-            <div class="team-container">
-                <div class="team-card">
-                    <div class="team-image"></div>
-                    <h4>Team Lead Name</h4>
-                    <p>Domain Name</p>
+    <!-- Team Leads -->
+    <div class="team-group">
+        <h3 class="team-role">Domain Leads</h3>
+
+        <div class="team-carousel" data-carousel>
+            <button class="team-arrow team-prev" aria-label="Previous team member">&#10094;</button>
+
+            <div class="team-stage">
+                <div class="team-track">
+
+                    <div class="team-card team-slide">
+                        <div class="team-image"></div>
+                        <h4>Souptika Manna</h4>
+                        <p>Web & App Development</p>
+                    </div>
+
+                    <div class="team-card team-slide">
+                        <div class="team-image"></div>
+                        <h4>Srijita Mondal</h4>
+                        <p>Cloud</p>
+                    </div>
+
+                    <div class="team-card team-slide">
+                        <div class="team-image"></div>
+                        <h4>Sattwika</h4>
+                        <p>Management</p>
+                    </div>
+
+                    <div class="team-card team-slide">
+                        <div class="team-image"></div>
+                        <h4>Saikat Kumar Sardar</h4>
+                        <p>Competitive Programming</p>
+                    </div>
+
+                    <div class="team-card team-slide">
+                        <div class="team-image"></div>
+                        <h4>Tiyasa Baul</h4>
+                        <p>Creative Media & PR</p>
+                    </div>
+
+                    <div class="team-card team-slide">
+                        <div class="team-image"></div>
+                        <h4>Rajanya Dey</h4>
+                        <p>UI/UX</p>
+                    </div>
+
+                    <div class="team-card team-slide">
+                        <div class="team-image"></div>
+                        <h4>Aditya Pramanik</h4>
+                        <p>AI/ML</p>
+                    </div>
+
                 </div>
             </div>
-        </div>
 
-        <div class="team-group">
-            <h3 class="team-role">Co-Leads</h3>
-            <div class="team-container">
-                <div class="team-card">
-                    <div class="team-image"></div>
-                    <h4>Co-Lead Name</h4>
-                    <p>Domain Name</p>
+            <button class="team-arrow team-next" aria-label="Next team member">&#10095;</button>
+            <div class="team-dots"></div>
+        </div>
+    </div>
+
+    <!-- Co-Leads -->
+    <div class="team-group">
+        <h3 class="team-role">Co-Leads</h3>
+
+        <div class="team-carousel" data-carousel>
+            <button class="team-arrow team-prev" aria-label="Previous team member">&#10094;</button>
+
+            <div class="team-stage">
+                <div class="team-track">
+
+                    <div class="team-card team-slide"><div class="team-image"></div><h4>Co-Lead Name</h4><p>Web & App Development</p></div>
+                    <div class="team-card team-slide"><div class="team-image"></div><h4>Co-Lead Name</h4><p>Cloud</p></div>
+                    <div class="team-card team-slide"><div class="team-image"></div><h4>Anindra Talukder</h4><p>Management</p></div>
+                    <div class="team-card team-slide"><div class="team-image"></div><h4>Co-Lead Name</h4><p>Competitive Programming</p></div>
+                    <div class="team-card team-slide"><div class="team-image"></div><h4>Supratik Saha</h4><p>Creative Media & PR</p></div>
+                    <div class="team-card team-slide"><div class="team-image"></div><h4>Ankana Debnath</h4><p>UI/UX</p></div>
+                    <div class="team-card team-slide"><div class="team-image"></div><h4>Co-Lead Name</h4><p>AI/ML</p></div>
+
                 </div>
             </div>
-        </div>
 
-        <div class="team-group">
-            <h3 class="team-role">Extended Core Team</h3>
-            <div class="team-container">
-                <div class="team-card">
-                    <div class="team-image"></div>
-                    <h4>Member Name</h4>
-                    <p>Domain Name</p>
+            <button class="team-arrow team-next" aria-label="Next team member">&#10095;</button>
+            <div class="team-dots"></div>
+        </div>
+    </div>
+
+    <!-- Extended Core Team -->
+    <div class="team-group">
+        <h3 class="team-role">Extended Core Team</h3>
+
+        <div class="team-carousel" data-carousel>
+            <button class="team-arrow team-prev" aria-label="Previous team member">&#10094;</button>
+
+            <div class="team-stage">
+                <div class="team-track">
+
+                    <div class="team-card team-slide"><div class="team-image"></div><h4>Member Name</h4><p>Web & App Development</p></div>
+                    <div class="team-card team-slide"><div class="team-image"></div><h4>Member Name</h4><p>Cloud</p></div>
+                    <div class="team-card team-slide"><div class="team-image"></div><h4>Member Name</h4><p>Management</p></div>
+                    <div class="team-card team-slide"><div class="team-image"></div><h4>Member Name</h4><p>Competitive Programming</p></div>
+                    <div class="team-card team-slide"><div class="team-image"></div><h4>Member Name</h4><p>Creative Media & PR</p></div>
+                    <div class="team-card team-slide"><div class="team-image"></div><h4>Member Name</h4><p>UI/UX</p></div>
+                    <div class="team-card team-slide"><div class="team-image"></div><h4>Member Name</h4><p>AI/ML</p></div>
+
                 </div>
             </div>
+
+            <button class="team-arrow team-next" aria-label="Next team member">&#10095;</button>
+            <div class="team-dots"></div>
         </div>
-    </section>
+    </div>
+
+</section>
+
 
     <!-- Join Section -->
     <section class="join" id="join">
@@ -214,6 +506,47 @@
         <a href="register.html" class="primary-btn">Register Now</a>
         <a href="login.html" class="secondary-btn">Member Login</a>
     </section>
+
+<!-- FAQ Section -->
+<section class="faq" id="faq">
+    <p class="section-tag">GOT QUESTIONS?</p>
+    <h2>Frequently Asked Questions</h2>
+    <p class="faq-subtitle">A few things you might want to know about GDGC MSIT.</p>
+
+    <div class="faq-container">
+
+        <details class="faq-item">
+            <summary>What is GDGC MSIT?</summary>
+            <p>GDGC MSIT is a student developer community where students
+                explore technology, learn together and collaborate on projects.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>Who can join the community?</summary>
+            <p>Students interested in technology, creativity, learning and
+                collaboration can register to become part of the community.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>Do I need prior coding experience?</summary>
+            <p>No. You can begin with curiosity and a willingness to learn.
+                Different domains offer opportunities to explore different skills.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>What happens after registration?</summary>
+            <p>Your registration details are submitted to the community
+                database for the authorised team to review.</p>
+        </details>
+
+        <details class="faq-item">
+            <summary>How can I connect with GDGC MSIT?</summary>
+            <p>You can use the registration page to join and visit our
+                LinkedIn page for community updates.</p>
+        </details>
+
+    </div>
+</section>
 
 </main>
 
@@ -229,6 +562,7 @@
             <a href="#domains">Domains</a>
             <a href="#events">Events</a>
             <a href="#team">Team</a>
+            <a href="#faq">FAQ</a>
         </div>
 
         <p class="copyright">
