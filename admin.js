@@ -10,6 +10,7 @@ const supabaseClient = window.supabase.createClient(
 const adminMessage = document.getElementById("admin-message");
 const membersList = document.getElementById("members-list");
 const logoutButton = document.getElementById("logout-button");
+const adminDashboardContent = document.getElementById("admin-dashboard-content");
 
 async function loadAdminDashboard() {
 
@@ -78,9 +79,11 @@ async function loadAdminDashboard() {
 
     adminMessage.textContent =
         members.length + " registered member(s) found.";
+
+    adminDashboardContent.hidden = false;
+    document.querySelector(".register-section").hidden = false;
 }
 
-// Admin logout
 logoutButton.addEventListener("click", async function () {
 
     const { error } = await supabaseClient.auth.signOut();

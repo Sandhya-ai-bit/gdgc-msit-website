@@ -52,6 +52,8 @@ async function loadMemberProfile() {
     document.getElementById("profile-domain").textContent =
         profile.domain || "Not provided";
 }
+// Show dashboard after successful profile loading
+document.querySelector(".member-dashboard").hidden = false;
 
 // Logout functionality
 document.getElementById("logout-button").addEventListener("click", async function () {
