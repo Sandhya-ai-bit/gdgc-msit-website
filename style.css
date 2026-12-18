@@ -1,5 +1,4 @@
-
-/* Basic Reset */
+/* 1. GLOBAL RESET AND BASE STYLES */
 * {
     margin: 0;
     padding: 0;
@@ -12,7 +11,7 @@ body {
     color: #202124;
 }
 
-/* Navbar */
+/* 2. NAVIGATION */
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -59,7 +58,7 @@ body {
     cursor: pointer;
 }
 
-/* Hero section */
+/* 3. HERO */
 .hero {
     min-height: 85vh;
     display: flex;
@@ -122,7 +121,7 @@ body {
     color: #202124;
 }
 
-/* About section */
+/* 4. ABOUT */
 .about {
     display: flex;
     justify-content: space-between;
@@ -173,7 +172,7 @@ body {
     line-height: 1.7;
 }
 
-/* Domains Section */
+/* 5. DOMAINS */
 .domains {
     padding: 80px 8%;
     background-color: #f8f9fa;
@@ -213,7 +212,7 @@ body {
     box-shadow: 0 8px 24px rgba(60, 64, 67, 0.12);
 }
 
-/* Events section */
+/* 6. EVENTS AND ACHIEVEMENTS */
 .events {
     padding: 80px 8%;
     background-color: #ffffff;
@@ -283,7 +282,7 @@ body {
     line-height: 1.6;
 }
 
-/* Team hierarchy */
+/* 7. TEAM */
 .team {
     padding: 80px 8%;
     background-color: #ffffff;
@@ -334,7 +333,7 @@ body {
     color: #5f6368;
 }
 
-/* Join section */
+/* 8. JOIN SECTION AND FOOTER */
 .join {
     padding: 80px 8%;
     background-color: #f8f9fa;
@@ -511,7 +510,7 @@ body {
         font-size: 28px;
     }
 }
-/* Dark Mode */
+/* 9. GLOBAL DARK MODE */
 body.dark-mode {
     background-color: #202124;
     color: #ffffff;
@@ -567,12 +566,7 @@ body.dark-mode .join-btn {
     color: #ffffff;
     border-color: #5f6368;
 }
-/* Smooth Scrolling */
-html {
-    scroll-behavior: smooth;
-}
-
-/* Registration Page */
+/* 10. AUTHENTICATION PAGES */
 .register-section {
     min-height: 100vh;
     display: flex;
@@ -684,7 +678,7 @@ footer a:hover {
     text-decoration: underline;
 }
 
-/* Member Dashboard */
+/* 11. MEMBER AND ADMIN DASHBOARDS */
 
 .member-dashboard {
     max-width: 900px;
@@ -890,7 +884,7 @@ footer a:hover {
     margin-right: 10px;
 }
 
-/* GLOBAL SMOOTH TRANSITIONS*/
+/* 12. GLOBAL INTERACTIONS AND TRANSITIONS */
 
 html {
     scroll-behavior: smooth;
@@ -977,7 +971,7 @@ button:active,
     }
 }
 
-/* EVENTS - 3D CAROUSEL */
+/* 13. EVENTS CAROUSEL */
 
 .events {
     overflow: hidden;
@@ -1681,7 +1675,6 @@ body.dark-mode .domains-heading > p:last-child {
     }
 }
 
-
 /* RESPONSIVE CAROUSEL OVERFLOW FIX */
 
 .event-carousel,
@@ -1831,7 +1824,6 @@ body.dark-mode .domains {
     }
 }
 
-
 /* EVENTS - CLEANER CAROUSEL DESIGN */
 
 .events {
@@ -1923,7 +1915,7 @@ body.dark-mode .events {
     }
 }
 
-/* FAQ SECTION */
+/* 15. FAQ */
 
 .faq {
     padding: 85px 8%;
@@ -1996,7 +1988,7 @@ body.dark-mode .faq-subtitle {
     color: #bdc1c6;
 }
 
-/* HERO TWO-COLUMN LAYOUT */
+/* 16. HERO LAYOUT AND CODE WINDOW */
 .hero {
     overflow: hidden;
     padding: 90px 8%;
@@ -2286,7 +2278,7 @@ body.dark-mode .floating-badge {
 }
 /* ABOUT SECTION */
 .about {
-    background: linear-gradient(120deg, #f0f5ff, #fff8ed, #f0fff6);
+    background: #FDF9F3;
 }
 
 body.dark-mode .about {
@@ -2294,7 +2286,7 @@ body.dark-mode .about {
 }
 /* ACHIEVEMENTS */
 .achievements {
-    background: linear-gradient(120deg, #f4f7ff, #fff9ef, #f2fff7);
+    background: #FDF9F3;
 }
 
 .achievement-container {
@@ -2326,7 +2318,7 @@ body.dark-mode .about {
 }
 
 body.dark-mode .achievements {
-    background: linear-gradient(120deg, #202b3d, #302b27, #20332d);
+    background: #202b3d !important;
 }
 
 body.dark-mode .achievement-card {
@@ -2410,7 +2402,7 @@ body.dark-mode .achievement-card {
     }
 }
 
-/* TEAM FLASHCARD CAROUSELS*/
+/* 17. TEAM CAROUSEL AND PROFILE CARDS */
 
 .team-group {
     margin-top: 65px;
@@ -2899,4 +2891,11 @@ section.faq {
 
 body.dark-mode section.faq {
     background: #202b3d !important;
+}
+/* ABOUT + ACHIEVEMENTS DARK MODE */
+body.dark-mode section.about,
+body.dark-mode section.achievements {
+    background: #202b3d !important;
+    background-image: none !important;
+    color: #ffffff;
 }
